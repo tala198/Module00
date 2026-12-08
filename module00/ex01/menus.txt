@@ -1,0 +1,84 @@
+FOOD SPOTTED IN THE FRIDGE
+- Skyr yogurt
+- Strawberry yogurt
+- Cream cheese
+- Sour cream
+- Spreadable cheese
+- Cheese blocks
+- Sliced cheese
+- Milk
+- Almond milk
+- Eggs
+- Strawberries
+- Grapes
+- Melon
+- Apples
+- Oranges
+- Lemons
+- Lettuce
+- Spinach
+- Leafy greens
+- Carrots
+- Cherry tomatoes
+- Red bell pepper
+- Green bell pepper
+- Cucumber
+- Sliced ham
+- Deli meat
+- Cold cuts
+- Prepared salad
+- Mixed salad
+- Potato or fruit salad
+- Cut fruit
+- Olives
+- Pickles
+- Dips and spreads
+- Ketchup
+- Mustard
+- Mayonnaise
+- Salad dressing
+- Jam
+- Preserves
+- Orange juice
+- Coca-Cola
+- Sparkling water
+- Evian water
+- San Pellegrino water
+
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day   | Dish                                                 |People| Fridge items used                                            |Preparation time |
+
+| Day 1 | Creamy Spinach and Cheese Pasta with Cherry Tomatoes | 4 | Spinach, cream cheese, cheese, cherry tomatoes                    | 25 min |
+| Day 2 | Chicken and Vegetable Wraps with Yogurt Sauce        | 4 | Lettuce, cucumber, carrots, cherry tomatoes, yogurt               | 25 min |
+| Day 3 | Lemon Chicken with Rice and Fresh Salad              | 5 | Lemons, lettuce, cucumber, carrots, cherry tomatoes, leafy greens | 30 min |
+| Day 4 | Ham and Cheese Omelette with Vegetable Salad         | 4 | Eggs, sliced ham, sliced cheese, spinach, lettuce, cucumber       | 20 min |
+| Day 5 | Cheesy Vegetable Quesadillas with Yogurt Dip         | 4 | Bell peppers, cheese, sour cream, yogurt                          | 25 min |
+
+SHOPPING LIST
+
+Aisle: Meat and Poultry
+| Item                                  | Estimated price (JOD) |
+
+| Chicken breast (approximately 1.5 kg) | 5.00 |
+
+Aisle: Bakery
+| Item                    | Estimated price (JOD) |
+
+| Tortilla wraps (1 pack) | 1.25 |
+
+Aisle: Pasta and Grains
+| Item          | Estimated price (JOD) |
+
+| Pasta (500 g) | 0.75 |
+| Rice (1 kg) | 1.50 |
+
+Aisle: Pantry
+| Item        | Estimated price (JOD) |
+
+| Cooking oil | 2.00 |
+| Garlic | 0.25 |
+| Salt and black pepper | 0.75 |
+| Nut-safe seasoning | 1.00 |
+
+Total: 12.50 JOD
