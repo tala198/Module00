@@ -1,0 +1,83 @@
+MESSAGE 1 – Email to the boss
+
+Tool used:Claude
+
+original prompt:
+
+"Write me an email for my boss."
+
+Result:
+
+Claude generated a generic professional email to the boss, providing a general work update, mentioning progress on current tasks, and asking whether there are any priorities or changes to discuss.
+
+Improved prompt:
+
+I am a project manager at Lumio, a 40-person company that manufactures lamps and lighting products. My manager is Marek.
+
+I am currently responsible for launching the AUBE range of lamps for Bazar Betelgeuse, a chain of 35 shops. The launch is planned in 6 weeks, but several things are not going according to plan.
+
+Write a professional and realistic email to my manager Marek explaining that the project is facing difficulties. Ask for a meeting to discuss the problems, priorities, and possible solutions. Keep the email concise, polite, and honest. Do not invent specific problems that I haven't mentioned.
+
+Result:
+
+Claude generated a professional email explaining that the AUBE launch is facing difficulties with six weeks remaining. It asks Marek for a meeting to review the situation, agree on priorities, and discuss possible solutions.
+
+What made the difference:
+
+The improved prompt provided context about my role, manager, project, client, and deadline. It also explained the purpose of the email and specified the desired tone, making the response more relevant and realistic.
+
+---
+
+MESSAGE 2 – Dinner idea
+
+Tool used:Claude
+
+Original prompt:
+
+"Give me a dinner idea."
+
+Result:
+
+Claude suggested a quick chicken and chickpea skillet with spices, onion, garlic, and lemon, served with rice or bread. It described the meal as a simple 30-minute, one-pan dinner.
+
+Improved prompt:
+
+I live with my partner and two children aged 9 and 6, so I need a dinner for four people. My friend Sam is also visiting for dinner in three days, making five people. Sam is allergic to nuts.
+
+Suggest a family-friendly dinner that takes no more than 30 minutes to prepare. Consider that children may prefer simple flavors. Make sure the meal is completely nut-free, and mention that all ingredients, including sauces and packaged products, must be checked for possible nut ingredients or cross-contamination. Give me the ingredients and step-by-step instructions.
+
+Result:
+
+Claude suggested a cheesy tomato chicken pasta suitable for five people, with simple ingredients and mild flavors. It also included preparation steps and detailed nut-allergy precautions, such as checking food labels and avoiding cross-contamination.
+
+**What made the difference:**
+
+Adding family details, the number of people, and Sam's nut allergy made the improved recipe more suitable, practical, and safe than the original generic suggestion.
+
+---
+
+MESSAGE 3 – How pensions work
+
+Tool used:*Claude
+
+Original prompt:
+
+Explain how pensions work.
+
+Result:
+
+Claude provided a general explanation of pensions, covering employee and employer contributions, different pension types, retirement income, and common financial risks. It also explained the importance of starting to save early.
+
+Improved prompt:
+
+I'm a 40-year-old project manager working at Lumio, a small company with 40 employees. I'm planning to move from Light City to Magrathea in five weeks because my company is relocating its headquarters.
+
+Explain how pensions work in simple, easy-to-understand language, including how employee and employer contributions work, how pensions are affected when changing jobs or moving, and what I should consider to avoid losing my pension benefits. Use practical examples and organize the explanation into clear sections. Avoid complicated financial terminology.
+
+Result:
+
+Claude provided almost the same general explanation of pensions as in the original response. It covered pension types, contributions, retirement income, and risks, but did not address the planned relocation or explain what happens to pension benefits when changing jobs.
+
+What made the difference:
+
+Although the improved prompt included personal details and specific questions, Claude gave almost the same generic answer without addressing the planned move or changing jobs.
